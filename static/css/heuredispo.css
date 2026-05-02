@@ -1,0 +1,63 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+.form-title {
+    text-align: center;
+    color: #333;
+}
+
+.unavailability-form {
+    max-width: 550px; /* Augmentez la largeur maximale du formulaire */
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 25px; /* Ajustez le rembourrage pour une taille légèrement plus grande */
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.form-input {
+    width: calc(100% - 20px); /* Ajustement pour tenir compte du padding */
+    padding: 15px; /* Ajustement du rembourrage pour une taille moyenne */
+    margin-bottom: 25px; /* Ajustement de la marge en bas */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #e0e0e0; /* Couleur de fond en gris pour les champs de saisie */
+}
+
+.form-button {
+    color: #fff; /* White text */
+    cursor: pointer;
+    transition: background-color 0.3s ease, letter-spacing 0.3s ease; /* Add transition for hover effect */
+    padding: 15px 20px; /* Ajustement du rembourrage pour une taille moyenne */
+    border: none; /* Remove default border */
+    background-color: #34b7d4;
+    border-radius: 5px; /* Rounded corners */
+    font-family: sans-serif; /* Set a generic sans-serif font */
+    font-size: 16px; /* Adjust font size */
+    text-align: center; /* Center text within the button */
+    display: inline-block; /* Make the button an inline-block element */
+    width: calc(100% - 20px); /* Make the button take up the full width of its parent, ajusté pour tenir compte du padding */
+}
+
+.form-button:hover {
+    background-color: #34495e; /* Couleur gris pour le bouton lors du survol */
+
+}
+
+@media screen and (max-width: 480px) {
+    .unavailability-form {
+        padding: 10px;
+    }
+}
+

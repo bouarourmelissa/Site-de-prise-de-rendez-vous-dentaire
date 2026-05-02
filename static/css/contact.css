@@ -1,0 +1,188 @@
+/* Overall body styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #fff; 
+}
+.tous{
+  background-color: #fff;
+}
+
+/* Contact section styles */
+.contact-section {
+  display: flex;
+  justify-content: flex-end; /* Align form to the right */
+  align-items: center;
+  min-height: 50vh; /* Set a minimum height for the contact section */
+}
+
+.contact-section .contact-info {
+  width: 80%;
+  max-width: 600px;
+  background-color: #fff; /* White background for the contact form */
+  border-radius: 10px; /* Rounded corners for the contact form */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle gray shadow */
+  padding: 30px;
+  margin-right: 50px; /* Add margin to the right of the form */
+}
+
+.contact-section .contact-form {
+  width: 100%; /* Make the form occupy the full width */
+}
+
+.contact-section .contact-form h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.contact-section .contact-form .input-field,
+.contact-section .contact-form textarea {
+  width: 100%; /* Make fields span the full width of the container */
+  padding: 10px; /* Adjust padding for desired field size */
+  margin-bottom: 15px;
+  border: 1px solid #ccc; /* Light border */
+  outline: none;
+  border-radius: 5px; /* Rounded corners */
+  font-size: 16px;
+  /* Added rule to prevent overflowing text */
+  box-sizing: border-box;
+  background-color: #eee; /* Light gray background for input fields */
+}
+
+.contact-section .contact-form .submit-btn {
+  /* Button styles remain the same */
+  background-color: #00b8b8; /* Blue button */
+  color: #fff; /* White button text */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.contact-section .contact-form .submit-btn:hover {
+  background-color: #00b8b8; /* Darker blue hover effect */
+}
+
+/* Generic button styles (can be further customized for specific buttons) */
+.submit-btn {
+  color: #fff; /* White text */
+  cursor: pointer;
+  transition: background-color 0.3s ease, letter-spacing 0.3s ease; /* Add transition for hover effect */
+  padding: 10px 20px; /* Adjust padding for better fit */
+  border: none; /* Remove default border */
+  background-color: gray;
+  border-radius: 5px; /* Rounded corners */
+  font-family: sans-serif; /* Set a generic sans-serif font */
+  font-size: 16px; /* Adjust font size */
+  text-align: center; /* Center text within the button */
+  display: inline-block; /* Make the button an inline-block element */
+  width: 100%;
+}
+
+.submit-btn:hover { /* Hover state styles */
+  background-color: #888; /* Gray background on hover */
+  letter-spacing: 0.1em; /* Increase letter spacing on hover */
+}
+
+/* Image container styles (assuming you want to keep the image container) */
+.image-container {
+  width: 100%; /* Makes the container fill the available width */
+}
+
+.image-container img {
+  width: 100%; /* Makes the image fill the container width */
+  height: auto; /* Maintains aspect ratio */
+}
+.contact-section {
+  display: flex;          /* Utiliser Flexbox pour aligner horizontalement */
+  align-items: center;    /* Aligner verticalement */
+  height: 100vh;          /* Prendre toute la hauteur de la fenêtre */
+  gap: 20px;              /* Espacement entre l'image et le formulaire */
+  padding: 20px;          /* Ajouter du padding autour de la section */
+  box-sizing: border-box; /* Inclure le padding dans la taille totale */
+}
+
+.image-container {
+  flex: 1;                /* L'image prendra une part égale de l'espace disponible */
+  display: flex;          /* Pour centrer l'image */
+  justify-content: center;
+  align-items: center;
+}
+
+.image-container img {
+  max-width: 100%;        /* S'assurer que l'image ne dépasse pas la taille du conteneur */
+  height: auto;           /* Garder les proportions de l'image */
+}
+
+.contact-info {
+  flex: 2;                /* Le formulaire prendra deux parts de l'espace disponible */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-form {
+  width: 100%;            /* Le formulaire prend toute la largeur disponible du conteneur */
+  max-width: 500px;       /* Limite maximale pour éviter un formulaire trop large */
+}
+
+.input-field, .submit-btn {
+  width: 100%;            /* Chaque champ prend toute la largeur du formulaire */
+  margin-bottom: 10px;    /* Espacement entre les champs */
+}
+
+/*responsive*/
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;            /* Permet aux enfants de se déplacer à la ligne suivante */
+  align-items: center;
+  height: 100vh;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.contact-info {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-form {
+  width: 100%;
+  max-width: 500px;
+}
+
+.input-field, .submit-btn {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+/* Media Queries pour les écrans plus petits */
+@media (max-width: 768px) {
+  .contact-section {
+      flex-direction: column; /* Disposition en colonne pour les petits écrans */
+      height: auto;           /* Hauteur automatique pour s'adapter au contenu */
+  }
+
+  .image-container, .contact-info {
+      flex: 1 1 100%;         /* Chaque élément prend 100% de la largeur */
+      max-width: 100%;        /* Limite maximale à 100% */
+  }
+
+  .contact-form {
+      max-width: 100%;        /* Formulaire prend toute la largeur disponible */
+  }
+}

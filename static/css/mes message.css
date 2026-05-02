@@ -1,0 +1,143 @@
+/* Overall Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-size: 1.1rem; /* Increase base font size for the body */
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Section */
+.heading {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.heading h3 {
+    font-size: 2.5rem; /* Increase font size for the main heading */
+    margin-bottom: 10px;
+}
+
+.heading p {
+    font-size: 1.2rem; /* Increase font size for the subheading */
+    color: #888;
+}
+
+/* Rendezvous Section */
+.Rendezvous {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.Rendezvous .title {
+    text-align: center;
+    font-size: 1.8rem; /* Increase font size for the section title */
+    margin-bottom: 20px;
+}
+
+.table-container {
+    overflow-x: auto;  /* Enable horizontal scrolling for large tables */
+    padding-left: 10px; /* Add padding to the left */
+    padding-right: 10px; /* Add padding to the right */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+th, td {
+    padding: 10px; /* Adjust padding for better spacing */
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 1.2rem; /* Increase font size for table content */
+    height: 40px; /* Explicit height for table cells to control row height */
+    line-height: 1.2; /* Line height to ensure text fits well within the cell */
+}
+
+th {
+    background-color: #26b7d4; /* Blue background for table header */
+    color: #fff; /* White text for header */
+    font-weight: bold;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+tr:nth-child(odd) {
+    background-color: #f9f9f9; /* Light gray background for odd rows */
+}
+
+.empty {
+    text-align: center;
+    font-size: 1.2rem; /* Increase font size for empty message */
+    color: #aaa;
+}
+
+/* Custom Button Styles */
+.delete-btn {
+    display: inline-block;
+    padding: 5px 10px; /* Reduce padding for the button */
+    background-color: #e74c3c; /* Red background for the button */
+    color: #fff; /* White text for the button */
+    text-decoration: none; /* Remove underline from the link */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 1.1rem; /* Reduce font size for the button */
+    line-height: 1; /* Ensure the button height remains controlled */
+    transition: background-color 0.3s; /* Smooth transition for background color */
+}
+
+.delete-btn:hover {
+    background-color: #c0392b; /* Darker red on hover */
+}
+
+/* Centering the button in the table cell */
+td.action {
+    text-align: center; /* Center the contents of the action column */
+    vertical-align: middle; /* Vertically align the contents in the middle */
+    padding: 0; /* Remove padding to avoid extra space */
+}
+
+/* Responsive Styles for Smaller Screens */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .heading h3 {
+        font-size: 2rem; /* Adjust font size for smaller screens */
+    }
+
+    .heading p {
+        font-size: 1rem; /* Adjust font size for smaller screens */
+    }
+
+    .Rendezvous .title {
+        font-size: 1.5rem; /* Adjust font size for smaller screens */
+    }
+
+    th, td {
+        font-size: 1rem; /* Adjust font size for smaller screens */
+        padding: 8px; /* Adjust padding for smaller screens */
+        height: 35px; /* Adjust height for smaller screens */
+    }
+
+    .table-container {
+        padding-left: 5px; /* Adjust padding for smaller screens */
+        padding-right: 5px; /* Adjust padding for smaller screens */
+    }
+
+    .delete-btn {
+        font-size: 0.8rem; /* Adjust font size for the button on smaller screens */
+        padding: 5px 8px; /* Adjust padding for the button on smaller screens */
+    }
+}
